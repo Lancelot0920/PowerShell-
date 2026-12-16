@@ -1,0 +1,8 @@
+大量改變副檔名
+C:\Users\hsun5\Downloads\TZZ_Unzip\7x10\var\log\hlog>ren *.* *.txt
+
+所有文件合併成一份
+C:\Users\hsun5\Downloads\TZZ_Unzip\7x10\var\log\hlog>type *.* > combined.txt
+
+查看金鑰
+wmic path softwarelicensingservice get OA3xOriginalProductKey

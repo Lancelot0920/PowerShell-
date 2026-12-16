@@ -1,0 +1,14 @@
+批次加入前綴名稱，而且保留原本的編號與排序
+	1. 開啟 PowerShell
+	   進入圖片所在的資料夾。
+	   在檔案總管的網址列輸入 powershell。
+	   按下 Enter。
+	2. 執行以下命令
+  		$prefix = "UPG-003_"
+  
+  		Get-ChildItem -File -Filter "*.png" |
+  			Where-Object { $_.BaseName -match '^\d+$' } |
+  			ForEach-Object {
+  				Rename-Item -LiteralPath $_.FullName `
+  					-NewName "$prefix$($_.Name)"
+  			}
